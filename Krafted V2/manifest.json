@@ -1,0 +1,17 @@
+{
+ "manifest_version": 3,
+ "name": "Krafted",
+ "version": "2.0.0",
+ "description": "A minimalist, customizable new tab page.",
+ "chrome_url_overrides": {
+  "newtab": "newtab.html"
+ },
+ "permissions": [
+  "search",
+  "bookmarks",
+  "topSites",
+  "system.cpu",
+  "system.memory",
+  "geolocation"
+ ]
+}
